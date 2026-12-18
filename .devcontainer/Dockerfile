@@ -12,7 +12,7 @@
 
 # One Playwright version for T6's headless shell and T4's full Chromium;
 # Renovate moves it with npm @playwright/test (renovate.json).
-ARG PLAYWRIGHT_VERSION=1.63.0
+ARG PLAYWRIGHT_VERSION=1.66.1
 
 # ── sbcl-builder: compile SBCL 2.6.5 from source ────────────────────────────
 # Apt on noble is frozen at SBCL 2.2.9; the sbcl.org Linux binary omits
